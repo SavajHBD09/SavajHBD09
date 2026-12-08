@@ -90,9 +90,9 @@
   <a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="ts"/></a>
 </p>
 
-<h3 align="center">🎨 Frontend</h3>
+<h3 align="center">🌐 Web &amp; Mobile Development</h3>
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="html"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="html"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="css"/></a>
   <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="react"/></a>
   <a href="https://nextjs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="nextjs"/></a>
@@ -100,20 +100,12 @@
   <a href="https://sass-lang.com" target="_blank"><img src="https://skillicons.dev/icons?i=sass&theme=dark" width="48" height="48" alt="sass"/></a>
   <a href="https://getbootstrap.com" target="_blank"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" height="48" alt="bootstrap"/></a>
   <a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="tailwind"/></a>
-</p>
-
-<h3 align="center">⚙️ Backend</h3>
-<p align="center">
-  <a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="nodejs"/></a>
+<a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="nodejs"/></a>
   <a href="https://expressjs.com" target="_blank"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="express"/></a>
   <a href="https://flask.palletsprojects.com" target="_blank"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="flask"/></a>
   <a href="https://www.djangoproject.com" target="_blank"><img src="https://skillicons.dev/icons?i=django&theme=dark" width="48" height="48" alt="django"/></a>
   <a href="https://nginx.org" target="_blank"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" height="48" alt="nginx"/></a>
-</p>
-
-<h3 align="center">📱 Mobile</h3>
-<p align="center">
-  <a href="https://flutter.dev" target="_blank"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="flutter"/></a>
+<a href="https://flutter.dev" target="_blank"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="flutter"/></a>
   <a href="https://developer.android.com/studio" target="_blank"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="androidstudio"/></a>
 </p>
 
