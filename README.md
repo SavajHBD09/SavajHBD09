@@ -138,9 +138,6 @@
   <a href="https://azure.microsoft.com" target="_blank"><img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48" alt="azure"/></a>
   <a href="https://cloud.google.com" target="_blank"><img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="48" height="48" alt="gcp"/></a>
   <a href="https://www.docker.com" target="_blank"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="docker"/></a>
-  <a href="https://www.linux.org" target="_blank"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="linux"/></a>
-  <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="git"/></a>
-  <a href="https://github.com" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="github"/></a>
 </p>
 
 <h3 align="center">🧰 Tools, Design & More</h3>
