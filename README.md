@@ -41,36 +41,11 @@
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-success?style=for-the-badge" alt="collab"/>
 </p>
 
-<br/>
+🎓 I am **Harshit Bhardwaj Dave**, a full-stack and mobile app developer pursuing a **B.Tech in Computer Engineering at Marwadi University**. I completed my Diploma in Computer Engineering at UPL University of Sustainable Technology in 2024.
 
-<table>
-<tr>
-<td width="62%" valign="top">
+👨‍💻 I enjoy learning new technologies and building practical applications. My projects include **[Skill Swap](https://github.com/SavajHBD09/Skill_Swap)**, a skill-exchange platform with live chat, video calls, and a shared whiteboard, and **[Gir Yatra](https://github.com/SavajHBD09/Gir_Yatra)**, a mobile travel guide with offline access. My internships at **Nexis Infotech** and **C-DAC** gave me hands-on experience in web development and system software.
 
-> 🎓 &nbsp;**Computer Science Engineer** in the making, from Gujarat, India 🇮🇳
-
-&nbsp;
-
-🔭 &nbsp;Building **[Gir_Yatra](https://github.com/SavajHBD09/Gir_Yatra)** 🦁 — a Flutter travel app for Gujarat's Gir forest <br/><br/>
-🔄 &nbsp;Building **[Skill_Swap](https://github.com/SavajHBD09/Skill_Swap)** — a real-time skill-exchange platform <br/><br/>
-🩺 &nbsp;Researching **AI in healthcare** & biomechanics <br/><br/>
-🌱 &nbsp;Grinding **DSA** and prepping for **top-tier tech interviews** <br/><br/>
-🤝 &nbsp;Open to collaborating on **ML / healthcare-tech** projects <br/><br/>
-💬 &nbsp;Ask me about **Python · Flask · Flutter · AWS · ML** <br/><br/>
-📫 &nbsp;Reach me → **harshitbbdave@gmail.com** <br/><br/>
-⚡ &nbsp;Fun fact: **I turn ideas into shipped products.**
-
-</td>
-<td width="38%" align="center" valign="top">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
-</td>
-</tr>
-</table>
-
-<!-- horizontal quote strip — keeps columns balanced, no empty space -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true" width="95%" alt="dev quote"/>
-</p>
+🤖 I am also interested in **machine learning and its applications in healthcare**. My fetal-health research compares classification models and uses SHAP to explain their predictions. I enjoy collaborative challenges, from leading a team at the **Odoo Hackathon** to earning a **Gold Certificate in Cisco APJC NetAcad Riders 2026**, where I ranked second in India and South Asia in Round 1.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
 
