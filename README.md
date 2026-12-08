@@ -88,8 +88,6 @@
   <a href="https://isocpp.org" target="_blank"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48" height="48" alt="cpp"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="js"/></a>
   <a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="ts"/></a>
-  <a href="https://dart.dev" target="_blank"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48" height="48" alt="dart"/></a>
-  <a href="https://kotlinlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" height="48" alt="kotlin"/></a>
 </p>
 
 <h3 align="center">🎨 Frontend</h3>
@@ -110,15 +108,12 @@
   <a href="https://expressjs.com" target="_blank"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" height="48" alt="express"/></a>
   <a href="https://flask.palletsprojects.com" target="_blank"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" height="48" alt="flask"/></a>
   <a href="https://www.djangoproject.com" target="_blank"><img src="https://skillicons.dev/icons?i=django&theme=dark" width="48" height="48" alt="django"/></a>
-  <a href="https://dotnet.microsoft.com" target="_blank"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" height="48" alt="dotnet"/></a>
   <a href="https://nginx.org" target="_blank"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" height="48" alt="nginx"/></a>
 </p>
 
 <h3 align="center">📱 Mobile</h3>
 <p align="center">
   <a href="https://flutter.dev" target="_blank"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="flutter"/></a>
-  <a href="https://dart.dev" target="_blank"><img src="https://skillicons.dev/icons?i=dart&theme=dark" width="48" height="48" alt="dart"/></a>
-  <a href="https://kotlinlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" height="48" alt="kotlin"/></a>
   <a href="https://developer.android.com/studio" target="_blank"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="androidstudio"/></a>
 </p>
 
@@ -141,10 +136,8 @@
 <p align="center">
   <a href="https://www.mongodb.com" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="mongodb"/></a>
   <a href="https://www.mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="mysql"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="postgres"/></a>
   <a href="https://www.sqlite.org" target="_blank"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" height="48" alt="sqlite"/></a>
   <a href="https://firebase.google.com" target="_blank"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48" alt="firebase"/></a>
-  <a href="https://www.oracle.com/database/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="oracle"/></a>
 </p>
 
 <h3 align="center">☁️ Cloud & DevOps</h3>
