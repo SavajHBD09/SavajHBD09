@@ -124,17 +124,13 @@
   <a href="https://ollama.com" target="_blank"><img src="https://cdn.simpleicons.org/ollama/white" width="48" height="48" alt="ollama"/></a>
 </p>
 
-<h3 align="center">🗄️ Databases</h3>
+<h3 align="center">☁️ Databases, Cloud &amp; DevOps</h3>
 <p align="center">
-  <a href="https://www.mongodb.com" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="mongodb"/></a>
+<a href="https://www.mongodb.com" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" height="48" alt="mongodb"/></a>
   <a href="https://www.mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="mysql"/></a>
   <a href="https://www.sqlite.org" target="_blank"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" height="48" alt="sqlite"/></a>
   <a href="https://firebase.google.com" target="_blank"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="48" height="48" alt="firebase"/></a>
-</p>
-
-<h3 align="center">☁️ Cloud & DevOps</h3>
-<p align="center">
-  <a href="https://aws.amazon.com" target="_blank"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="aws"/></a>
+<a href="https://aws.amazon.com" target="_blank"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="aws"/></a>
   <a href="https://azure.microsoft.com" target="_blank"><img src="https://skillicons.dev/icons?i=azure&theme=dark" width="48" height="48" alt="azure"/></a>
   <a href="https://cloud.google.com" target="_blank"><img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="48" height="48" alt="gcp"/></a>
   <a href="https://www.docker.com" target="_blank"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="docker"/></a>
