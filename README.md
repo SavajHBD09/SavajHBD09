@@ -6,15 +6,10 @@
 
 <!-- ╔══════════════════════ ANIMATED HOLOGRAPHIC HEADER ══════════════════════╗ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,30:6A11CB,70:8E2DE2,100:A855F7&height=240&section=header&text=Harshit%20Dave&fontSize=78&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%E2%9C%A6%20AI%2FML%20%E2%9C%A6%20Cloud%20%E2%9C%A6%20Mobile&descAlignY=58&descSize=20&stroke=A855F7&strokeWidth=2" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,30:6A11CB,70:8E2DE2,100:A855F7&height=240&section=header&text=Harshit%20Dave&fontSize=78&fontColor=ffffff&animation=fadeIn&fontAlignY=36&stroke=A855F7&strokeWidth=2" width="100%"/>
 </p>
 
-<!-- ╔══════════════════════ TYPING ANIMATION ══════════════════════╗ -->
-<p align="center">
-  <a href="https://github.com/SavajHBD09">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&duration=2400&pause=600&color=A855F7&center=true&vCenter=true&width=820&height=70&lines=Hi+there!+I'm+Harshit+%F0%9F%91%8B;Computer+Science+Engineer+in+the+making+%F0%9F%8E%93;Full-Stack+%26+Mobile+App+Developer+%F0%9F%93%B1;AI+%2F+ML+Research+%26+Builder+%F0%9F%A4%96;Cloud+%26+AWS+Explorer+%E2%98%81%EF%B8%8F;Turning+ideas+into+real+products+%F0%9F%9A%80" alt="Typing SVG"/>
-  </a>
-</p>
+
 
 <!-- ╔══════════════════════ SOCIAL MEDIA ══════════════════════╗ -->
 <p align="center">
