@@ -48,8 +48,6 @@
 <!-- ╔══════════════════════ TECH ARSENAL · NO DROPDOWNS ══════════════════════╗ -->
 ## 🛠️ Tech Arsenal
 
-<p align="center"><i>✨ Real brand logos · every icon verified · click to open official site ✨</i></p>
-
 <h3 align="center">👨‍💻 Languages</h3>
 <p align="center">
   <a href="https://www.python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="python"/></a>
@@ -124,102 +122,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
 
-<!-- ╔══════════════════════ SKILL RADAR ══════════════════════╗ -->
-## 📈 Core Proficiency
-
-<p align="center">
-  <img src="https://quickchart.io/chart?bkg=transparent&w=520&h=420&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Python%27%2C%27Flask%27%2C%27Flutter%27%2C%27React%27%2C%27ML%20%2F%20DS%27%2C%27AWS%27%2C%27MongoDB%27%2C%27Docker%27%2C%27DSA%27%2C%27Git%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Proficiency%20%25%27%2Cdata%3A%5B95%2C90%2C85%2C80%2C80%2C75%2C80%2C70%2C80%2C95%5D%2CbackgroundColor%3A%27rgba%28142%2C45%2C226%2C0.40%29%27%2CborderColor%3A%27rgba%28168%2C85%2C247%2C1%29%27%2CborderWidth%3A2%2CpointBackgroundColor%3A%27%23ffffff%27%2CpointBorderColor%3A%27%23A855F7%27%2CpointRadius%3A3%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Blabels%3A%7BfontColor%3A%27%23cbb6ff%27%2CfontSize%3A14%7D%7D%2Cscale%3A%7Bticks%3A%7Bdisplay%3Afalse%2Cmin%3A0%2Cmax%3A100%2CbeginAtZero%3Atrue%7D%2CgridLines%3A%7Bcolor%3A%27rgba%28168%2C85%2C247%2C0.25%29%27%7D%2CangleLines%3A%7Bcolor%3A%27rgba%28168%2C85%2C247%2C0.25%29%27%7D%2CpointLabels%3A%7BfontColor%3A%27%23ffffff%27%2CfontSize%3A14%7D%7D%7D%7D" width="55%" alt="Skill radar chart"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
-
-<!-- ╔══════════════════════ FEATURED PROJECTS ══════════════════════╗ -->
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/SavajHBD09/Gir_Yatra">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SavajHBD09&repo=Gir_Yatra&theme=midnight-purple&hide_border=true" />
-  </a>
-  <a href="https://github.com/SavajHBD09/Skill_Swap">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SavajHBD09&repo=Skill_Swap&theme=midnight-purple&hide_border=true" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/SavajHBD09/Hotel-Management-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SavajHBD09&repo=Hotel-Management-App&theme=midnight-purple&hide_border=true" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
-
-<!-- ╔══════════════════════ GITHUB ANALYTICS ══════════════════════╗ -->
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SavajHBD09&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SavajHBD09&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SavajHBD09&theme=midnight-purple&hide_border=true&fire=A855F7&ring=8E2DE2&currStreakLabel=A855F7" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SavajHBD09&theme=midnight_purple" width="95%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SavajHBD09&theme=midnight_purple" width="30%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SavajHBD09&theme=midnight_purple" width="30%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SavajHBD09&theme=midnight_purple&utcOffset=5.5" width="30%" />
-</p>
-
-<!-- ANIMATED CONTRIBUTION ACTIVITY GRAPH (no name in title, zero setup) -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SavajHBD09&custom_title=Contribution%20Activity&theme=react-dark&bg_color=0d1117&color=A855F7&line=8E2DE2&point=ffffff&area=true&area_color=4A00E0&hide_border=true" width="95%" />
-</p>
-
-<!-- TROPHIES -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SavajHBD09&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=8" width="95%" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
-
-<!-- ╔══════════════════════ CODING PROFILES ══════════════════════╗ -->
-## ⚔️ Coding Profiles
-
-<p align="center">
-  <a href="https://leetcode.com/u/ErL8pJMOTX/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.kaggle.com/harshitsavajdave"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/profile/harshitbbdave"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
-  <a href="https://www.geeksforgeeks.org/profile/harshit1t10"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A00E0,50:8E2DE2,100:A855F7&height=4&section=header" width="100%"/>
-
 <!-- ╔══════════════════════ FOOTER ══════════════════════╗ -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=560&lines=Thanks+for+visiting!+%E2%AD%90;Let's+build+something+amazing+together+%F0%9F%9A%80" alt="footer typing" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:6A11CB,100:4A00E0&height=140&section=footer" width="100%"/>
 </p>
-
-<!-- ════════════════════════════════════════════════════════════════════
-  OPTIONAL ADD-ONS (need a one-time GitHub Action — see profile-assets.yml)
-  These are commented out so NOTHING shows broken. After you run the
-  workflow once, delete the surrounding comment markers to switch them on.
-
-  --- 3D CONTRIBUTION SKYLINE (no username title) ---
-  <h2 align="center">🧊 3D Contribution Skyline</h2>
-  <p align="center">
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3d"/>
-  </p>
-
-  --- CONTRIBUTION SNAKE ---
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SavajHBD09/SavajHBD09/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/SavajHBD09/SavajHBD09/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-═════════════════════════════════════════════════════════════════════ -->
